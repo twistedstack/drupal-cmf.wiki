@@ -42,11 +42,11 @@ Track, view, and manage changes made to content items.
 
 ---
 
-# Workflow
+## Workflow
 
 The Event Workflow defines a predictable lifecycle for all Event nodes.
 
-## Workflow States
+### Workflow States
 
 Draft → Published → Archived
 
@@ -56,7 +56,7 @@ Draft → Published → Archived
 | Published | `published` | Yes | Yes | Content is live and publicly accessible. |
 | Archived | `archived` | Yes | No | Content no longer active but preserved. |
 
-## Workflow Transitions
+### Workflow Transitions
 
 Move content from Draft, Published and Archived states.
 
