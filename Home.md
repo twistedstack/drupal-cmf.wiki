@@ -1,6 +1,4 @@
-Here’s a clean, GitHub-ready **README.md** plus a screenshot section you can drop into your module repo.
 
----
 
 ## Add Content Dropdown Block
 
@@ -158,8 +156,5 @@ drupal-add-content-dropdown-block
 
 ---
 
-If you want, I can next:
 
-* Generate a **real UI screenshot from actual Drupal markup (more authentic)**
-* Or create a **GIF demo for your README (way more impressive)**
 
