@@ -11,7 +11,7 @@ This block dynamically displays links to create content based on:
 
 ---
 
-## ✨ Features
+### ✨ Features
 
 * ✅ Role-aware (respects `create {type} content` permissions)
 * ✅ Configurable content types per block instance
@@ -23,7 +23,7 @@ This block dynamically displays links to create content based on:
 
 ## 📸 Screenshot
 
-![Add Content Dropdown](./docs/screenshot.png)
+![Add Content Dropdown](https://github.com/twistedstack/drupal-cmf/blob/main/modules/custom/dynamic_admin_block_starter/img.png)
 
 > Example of the dropdown block displayed on an admin dashboard.
 
